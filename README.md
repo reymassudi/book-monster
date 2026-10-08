@@ -8,7 +8,11 @@ I built it at university in 2020: the React frontend and the whole Express + Mon
 It's here mostly as it was. In 2026 I only tidied it up: secrets moved into environment
 variables, the two repos merged into one, and it builds on current Node.
 
-![Login screen](docs/login.png)
+| Book list | Book page |
+|---|---|
+| ![Book list with search](docs/home.png) | ![Book page with rating, shelves and reviews](docs/book.png) |
+
+<sub>Screenshots use sample data and placeholder covers.</sub>
 
 ## What it does
 

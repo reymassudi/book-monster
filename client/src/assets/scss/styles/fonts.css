@@ -1,0 +1,55 @@
+body {
+    font-family: Vazirmatn, sans-serif;
+}
+@font-face {
+    font-family: Lalezar;
+    font-style: normal;
+    font-weight: normal;
+    src: url('../../fonts/ttf/Lalezar-Regular.ttf');
+    src: url('../../fonts/ttf/Lalezar-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Sahel;
+    font-style: normal;
+    font-weight: bold;
+    src: url('../../fonts/eot/Sahel-Bold.eot');
+    src: url('../../fonts/eot/Sahel-Bold.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel-Bold.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel-Bold.woff') format('woff'),;
+}
+@font-face {
+    font-family: Sahel;
+    font-style: normal;
+    font-weight: normal;
+    src: url('../../fonts/eot/Sahel.eot');
+    src: url('../../fonts/eot/Sahel.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel.woff') format('woff'),;
+}
+@font-face {
+    font-family: Sahel;
+    font-style: normal;
+    font-weight: 900;
+    src: url('../../fonts/eot/Sahel-Black.eot');
+    src: url('../../fonts/eot/Sahel-Black.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel-Black.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel-Black.woff') format('woff'),;
+}
+
+@font-face {
+    font-family: SahelFD;
+    font-style: normal;
+    font-weight: 900;
+    src: url('../../fonts/eot/Sahel-Black-FD.eot');
+    src: url('../../fonts/eot/Sahel-Black-FD.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel-Black-FD.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel-Black-FD.woff') format('woff'),;
+}
+
+@font-face {
+    font-family: SahelFD;
+    font-style: normal;
+    font-weight: normal;
+    src: url('../../fonts/eot/Sahel-FD.eot');
+    src: url('../../fonts/eot/Sahel-FD.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel-FD.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel-FD.woff') format('woff'),;
+}
+@font-face {
+    font-family: SahelFD;
+    font-style: normal;
+    font-weight: bold;
+    src: url('../../fonts/eot/Sahel-Bold-FD.eot');
+    src: url('../../fonts/eot/Sahel-Bold-FD.eot?#iefix') format('embedded-opentype'), /* FF3.6+, IE9, Chrome6+, Saf5.1+*/ url('../../fonts/ttf/Sahel-Bold-FD.ttf') format('truetype'), /* FF39+,Chrome36+, Opera24+*/ url('../../fonts/woff/Sahel-Bold-FD.woff') format('woff'),;
+}
